@@ -1,4 +1,8 @@
 Richard Loves to eat
 MikailLovesToEat
 MatthewLovesToEat
+<<<<<<< HEAD
 RaymondLikesToEat
+=======
+NoahLikesToEat
+>>>>>>> fatAssChronoV2
